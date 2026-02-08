@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "e39704854fdda9cd",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f4d4e387e2afb78",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a4b23f98eec25cac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/geographic-constraint-drives-institutional-innovation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "geographic-constraint-drives-institutional-innovation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d59a68347d9fba5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "46eff913076ae263",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da3437d73475303e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "89e82586f400aa90",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d6abfd95fab4d8ae",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1b77317c93d78aa5",
+    "type": "split",
+    "children": [
+      {
+        "id": "363566677796b5ba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f643383d3f64fa1b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "notes/geographic-constraint-drives-institutional-innovation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for geographic-constraint-drives-institutional-innovation"
+            }
+          },
+          {
+            "id": "daaff87cda26c196",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "notes/geographic-constraint-drives-institutional-innovation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from geographic-constraint-drives-institutional-innovation"
+            }
+          },
+          {
+            "id": "6eb7e11e8eb5b51c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "fb843791aa40b14b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bb1c48d97c77979b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "notes/geographic-constraint-drives-institutional-innovation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of geographic-constraint-drives-institutional-innovation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a4b23f98eec25cac",
+  "lastOpenFiles": [
+    "references/Martin - How to Redraw a City (2025).md",
+    "references/Albrecht - How to Spot a Monopoly (2025).md",
+    "contestability.md",
+    "notes/pareto-vs-kaldor-hicks-in-practice.md",
+    "notes/land-readjustment-as-third-way.md",
+    "maps/Works in Progress Issues 19-21 Discussion.md",
+    "notes/adjacent-possible-and-convergent-discovery.md",
+    "notes/ise-shrine-cyclical-rebuilding.md",
+    "notes/bell-labs-monopoly-innovation-paradox.md"
+  ]
+}

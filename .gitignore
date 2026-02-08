@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Quartz build output
+public/
+.quartz-cache/
+
+# Obsidian
+.obsidian/
+
+# macOS
+.DS_Store
+
+# R artifacts
+.Rhistory
+.RData
+
+# Environment
+.env
